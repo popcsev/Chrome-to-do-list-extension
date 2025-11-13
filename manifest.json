@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Obsidian Daily Dashboard",
+  "version": "1.0.0",
+  "description": "A Momentum-style dashboard with Obsidian notes integration and daily to-do list",
+  "permissions": [
+    "storage",
+    "unlimitedStorage"
+  ],
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}

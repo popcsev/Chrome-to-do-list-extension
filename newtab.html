@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Tab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Background Image -->
+  <div id="background"></div>
+
+  <!-- Main Container -->
+  <div class="container">
+    <!-- Top Section: Time & Greeting -->
+    <div class="top-section">
+      <div id="time" class="time"></div>
+      <div id="greeting" class="greeting"></div>
+    </div>
+
+    <!-- Middle Section: Main Focus -->
+    <div class="middle-section">
+      <div id="focus-question" class="focus-question">What is your main focus for today?</div>
+      <input type="text" id="focus-input" class="focus-input" placeholder="Enter your main focus...">
+      <div id="focus-display" class="focus-display"></div>
+    </div>
+
+    <!-- To-Do List Section -->
+    <div class="todo-section">
+      <h2 class="todo-title">Today's Tasks</h2>
+      <div class="todo-input-container">
+        <input type="text" id="todo-input" class="todo-input" placeholder="Add a new task...">
+        <button id="add-todo-btn" class="add-todo-btn">+</button>
+      </div>
+      <ul id="todo-list" class="todo-list"></ul>
+    </div>
+
+    <!-- Obsidian Notes Section -->
+    <div class="obsidian-section">
+      <div class="obsidian-header">
+        <h2 class="obsidian-title">Obsidian Notes</h2>
+        <button id="select-folder-btn" class="select-folder-btn">Select Vault</button>
+        <button id="refresh-notes-btn" class="refresh-notes-btn" style="display: none;">Refresh</button>
+      </div>
+      <div id="obsidian-status" class="obsidian-status">No vault selected</div>
+      <div id="notes-container" class="notes-container"></div>
+    </div>
+
+    <!-- Settings Icon -->
+    <div class="settings-icon" id="settings-icon">⚙️</div>
+  </div>
+
+  <!-- Settings Modal -->
+  <div id="settings-modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Settings</h2>
+
+      <div class="setting-group">
+        <label for="name-input">Your Name:</label>
+        <input type="text" id="name-input" placeholder="Enter your name">
+      </div>
+
+      <div class="setting-group">
+        <label for="background-url">Background Image URL:</label>
+        <input type="text" id="background-url" placeholder="Enter image URL or leave blank">
+        <button id="upload-background-btn">Upload Image</button>
+        <input type="file" id="background-file-input" accept="image/*" style="display: none;">
+      </div>
+
+      <div class="setting-group">
+        <label for="notes-file-pattern">Daily Note Pattern:</label>
+        <input type="text" id="notes-file-pattern" placeholder="e.g., Daily/{{date}}.md">
+        <small>Use {{date}} for today's date (YYYY-MM-DD format)</small>
+      </div>
+
+      <button id="save-settings-btn" class="save-btn">Save Settings</button>
+    </div>
+  </div>
+
+  <script src="newtab.js"></script>
+</body>
+</html>
